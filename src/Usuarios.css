@@ -1,0 +1,29 @@
+/* O container principal serve apenas para centralizar */
+.container-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ocupa a altura toda da tela */
+    background-color: #fafafa; /* Fundo escuro da página toda */
+}
+
+/* O estilo da "caixa" vai apenas para o card-login */
+.card-login {
+    background-color: #0035cc; /* O azul que você escolheu */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+/* Estilo dos inputs permanece quase igual, mas dentro da classe */
+.card-login input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: #16213e;
+    color: white;
+}
