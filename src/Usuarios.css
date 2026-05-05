@@ -1,29 +1,69 @@
-/* O container principal serve apenas para centralizar */
 .container-principal {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh; /* Ocupa a altura toda da tela */
-    background-color: #fafafa; /* Fundo escuro da página toda */
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* O estilo da "caixa" vai apenas para o card-login */
 .card-login {
-    background-color: #0035cc; /* O azul que você escolheu */
+    background-color: #e6e6e6;
     padding: 40px;
-    border-radius: 15px;
-    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+    border-radius: 30px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.15);
     display: flex;
     flex-direction: column;
-    width: 300px;
+    width: 350px;
+    align-items: center;
 }
 
-/* Estilo dos inputs permanece quase igual, mas dentro da classe */
+#nome {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 20px;
+    align-self: flex-start;
+    margin-left: 10px;
+}
+
 .card-login input {
+    width: 100%;
+    padding: 12px 15px;
     margin-bottom: 15px;
-    padding: 12px;
+    border: 1px solid #ccc;
     border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.05);
+    font-size: 16px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.card-login input:focus {
+    border-color: #ff7b72;
+}
+
+.card-login button {
+    width: 100%;
+    padding: 15px;
+    background-color: #f87a76;
+    color: #000;
     border: none;
-    background-color: #16213e;
-    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+.card-login button:hover {
+    background-color: #e66b67;
+}
+
+.card-login button:active {
+    transform: scale(0.98);
 }
